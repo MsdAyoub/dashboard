@@ -1,0 +1,153 @@
+*{
+    padding: 0;
+    margin: 0;
+    color: white;
+}
+body{
+    background-color: #011;
+    display: flex;
+}
+.img-box{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.img-box img{
+    width: 100%;
+}
+.profaile{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.menu{
+    background-color:#123 ;
+    width: 260px;
+    height: 100vh;
+    padding: 20px;
+}
+ul{
+    list-style: none;
+    position: relative;
+    height: 95%;
+}
+ul li a {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    text-decoration: none;
+    margin:   10px;
+    padding: 10px 0;
+    border-radius: 5px;
+    padding-left: 1rem;
+    transition: .5s;
+}
+ul li a:hover{
+    background-color: #ffffff55;
+}
+.home{
+    background-color: #ffffff55;
+    border-radius: 5px;
+    outline: none;
+    
+}
+i{
+    font-size: 25px;
+}
+.log-out{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+.log-out a{
+    background-color: red;
+}
+p{
+    font-family: sans-serif;
+    font-weight: 600;
+}
+.content{
+    width: 100%;
+}
+.info{
+    background-color:#0481ff;
+    display: flex;
+    justify-content: space-between;
+    margin: 0.5rem 10px;
+    border-radius: 4px;
+    padding: 6px;
+    align-items: center;
+
+}
+.container{
+    background-color: #123 ;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    margin-left: 10px ;
+    border-radius: 5px;
+    margin-bottom:8px ;
+    flex-grow: 1;
+}
+.container:hover{
+    background-color: #ffffff55;
+}
+.fa-user{
+    font-size: 40px;
+}
+.p{
+    font-size: 20px;
+}
+.containers{
+    display: flex;
+    flex-wrap: wrap;
+}
+.fa-pen{
+    font-size: 40px;
+}
+.fa-table{
+    font-size: 40px;
+}
+.fa-dollar{
+    font-size: 40px;
+}
+
+#table{
+    font-size: 25px;
+}
+
+table{
+    width: 100%;
+    text-align: center;
+    margin-left: 10px;
+    border-spacing: 8px;
+}
+#pen{
+    font-size: 25px;
+}
+th ,td{
+    background-color: #123;
+    height: 40px;
+    border-radius: 5px;
+
+}
+th{
+    background-color: #0481ff;
+
+}
+td:hover{
+    background-color: #ffffff55;
+}
+ .count , .price{
+    padding: 6px;
+    border-radius: 4px;
+}
+.count{
+    background-color: gold;
+}
+.price{
+    background-color: green;
+}
